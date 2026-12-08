@@ -1,4 +1,19 @@
 body{
-    background-color:antiquewhite
-    background-image:
+    background-color:antiquewhite;
+    text-align: center;
+    margin:0 ;
+}
+h1{
+    background-color: chartreuse;
+    padding: 10px;margin:0 ;
+    font-weight: 300;
+    font-style: normal;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h2{
+    background-color: rgb(245, 213, 226);
+    padding: 10px;margin:0 ;
+    font-weight: 300;
+    font-style: normal;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
