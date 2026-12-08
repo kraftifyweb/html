@@ -17,3 +17,16 @@ h2{
     font-style: normal;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
+ul{
+    display: flex;
+    margin: 0;
+    width: 100%;
+    background-color: aqua;  
+}
+li{
+    list-style: none;
+    padding: 20px 70px;
+}
+a{
+    text-decoration: none;
+}
